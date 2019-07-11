@@ -14,7 +14,7 @@ Tem bastante gente recompartilhando uma obra de arte (mais especificamente um [v
 
 Esta obra se chama "Squaring the Circle" (Quadrado do Círculo) e faz parte da exposição ["Cartography of Control"](http://www.kohngallery.com/troika-exhibitions/2015/1/8/troika-cartography-of-control) (Cartografia do Controle), do coletivo [Troika](https://www.instagram.com/troika_london/), formado por Conny Freyer, Eva Rucki e Sebastien Noel.
 
-O que essa obra tem de interessante? Dependendo do ângulo em que ela é vista ela aparenta ter formas distintas. Especialmente em dois pontos de observação, a escultura feita de um tubo preto modelado se parece com um contorno em um plano. Em um desses pontos ela dá a ilusão de ser um círculo e em outro ela vira um quadrado. Aqui está ela na frente de um espelho, em outra expo [em Hong Kong](https://trendland.com/troika-squaring-the-circle/):
+O que essa obra tem de interessante? Dependendo do ângulo em que ela é vista ela aparenta ter formas distintas. Especialmente em dois pontos de observação, a escultura feita de um tubo preto modelado se parece com um contorno em um plano. Em um desses pontos ela dá a ilusão de ser um círculo e em outro ela vira um quadrado. Aqui está ela, numa outra expo [em Hong Kong](https://trendland.com/troika-squaring-the-circle/), na frente de um espelho:
 
 !["Squaring the circle"](https://1aike31wshtt3k0e9u2nxtwz-wpengine.netdna-ssl.com/wp-content/uploads/2013/06/Troika_Squaring_the_circle_2-600x400.jpg)
 
