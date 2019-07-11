@@ -16,7 +16,9 @@ Esta obra se chama "Squaring the Circle" (Quadrado do Círculo) e faz parte da e
 
 O que essa obra tem de interessante? Dependendo do ângulo em que ela é vista ela aparenta ter formas distintas. Especialmente em dois pontos de observação, a escultura feita de um tubo preto modelado se parece com um contorno em um plano. Em um desses pontos ela dá a ilusão de ser um círculo e em outro ela vira um quadrado. Aqui está ela na frente de um espelho, em outra expo [em Hong Kong](https://trendland.com/troika-squaring-the-circle/):
 
-!["Squaring the circle"](https://trendland.com/wp-content/uploads/2013/06/Troika_Squaring_the_circle_2.jpg)
+!["Squaring the circle"](https://1aike31wshtt3k0e9u2nxtwz-wpengine.netdna-ssl.com/wp-content/uploads/2013/06/Troika_Squaring_the_circle_2-600x400.jpg)
+
+Como isso é possível? O nome da magia é matemática. A partir de relações geométricas é possível calcular uma forma que tenha 
 
 !["Squaring the circle"](https://instagram.fplu11-1.fna.fbcdn.net/vp/66079b2099d9029fb7900fbbe435255a/5DAC4ECA/t51.2885-15/sh0.08/e35/s640x640/65225452_148055996338359_8512036101430291430_n.jpg?_nc_ht=instagram.fplu11-1.fna.fbcdn.net)
 
@@ -24,3 +26,14 @@ O que essa obra tem de interessante? Dependendo do ângulo em que ela é vista e
 
 
 (https://observer.com/2015/01/artist-collective-troika-flips-gravity-at-l-a-s-kohn-gallery/)
+
+
+https://www.instagram.com/p/BzkzrLSnCHe/?igshid=1cht3tus0piz1
+
+https://en.wikipedia.org/wiki/Squaring_the_circle
+
+https://pt.wikipedia.org/wiki/Triarquia
+
+https://observer.com/2015/01/artist-collective-troika-flips-gravity-at-l-a-s-kohn-gallery/
+
+https://trendland.com/troika-squaring-the-circle/
