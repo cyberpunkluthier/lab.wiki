@@ -14,7 +14,7 @@ a ideia é integrar nosso grupo com o público de lá e pessoas de outros contex
 
 para começar seu laboratório ao final da oficina você pode levar os componentes que dessoldou =]
 
-> canibalizar: aproveitar peça(s) de [equipamento desativado] para reposição em outro igual ou similar [Houaiss]
+> canibalizar: aproveitar peças de equipamento para reposição em outro [houaiss]
 
 ## serviço
 
