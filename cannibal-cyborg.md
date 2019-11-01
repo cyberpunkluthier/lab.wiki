@@ -28,17 +28,17 @@ para começar seu laboratório ao final da oficina você pode levar os component
 
 proposta de: marcos assis @metamero
 
-## monitores
+### monitores
 
 * pedro blanc @blancpedro (confirmado)
 
-## participantes interessades
+### participantes interessades
 
 * effe @EffeSchmidlin 
 * drika @adrianodrika 
 * ingrid @spenglerr 
 
-## vagas
+### vagas
 ```
 4 noobs por monitor
 2 monitores confirmados
