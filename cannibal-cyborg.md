@@ -32,7 +32,7 @@ proposta de: marcos assis @metamero
 
 * pedro blanc @blancpedro (confirmado)
 
-### participantes interessades
+### participantes
 
 * effe @EffeSchmidlin 
 * drika @adrianodrika 
